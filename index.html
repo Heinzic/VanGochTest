@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniil Ryzhenko</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="normalize.css">
+    <link rel="stylesheet" href="main.css">
+
+    <script src="./index.js"></script>
+</head>
+<body class="wrapper">
+    <header class="header">
+        <div class="header__logo">
+            <img src="./public/logo.png" alt="Logo">
+        </div>
+        <nav class="header__nav">
+            <ul class="header__nav-list">
+                <li><a class="header__nav-link" href="#">Главная</a></li>
+                <li><a class="header__nav-link" href="#">Каталог</a></li>
+                <li><a class="header__nav-link" href="#">О компании</a></li>
+                <li><a class="header__nav-link" href="#">Оплата и доставка</a></li>
+                <li><a class="header__nav-link" href="#">Контакты</a></li>
+            </ul>
+        </nav>
+        <div class="burger-button">
+            <svg class="burger-icon burger-icon_open" width="50" height="51" viewBox="0 0 50 51" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="0.5" y="0.785706" width="49" height="49" rx="7.5" stroke="#272A33"/>
+                <rect x="14" y="16.2857" width="23" height="2" rx="1" fill="#272A33"/>
+                <rect x="14" y="24.2857" width="23" height="2" rx="1" fill="#272A33"/>
+                <rect x="14" y="32.2857" width="23" height="2" rx="1" fill="#272A33"/>
+            </svg>
+            <svg class="burger-icon" width="50" height="51" viewBox="0 0 50 51" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="0.5" y="0.785645" width="49" height="49" rx="7.5" stroke="#272A33"/>
+                <path d="M17.2898 32.7097C16.9034 32.3226 16.9034 31.695 17.2898 31.3079L31.2819 17.2903C31.6683 16.9032 32.2948 16.9032 32.6812 17.2903C33.0675 17.6774 33.0675 18.305 32.6812 18.6921L18.689 32.7097C18.3026 33.0968 17.6762 33.0968 17.2898 32.7097Z" fill="#272A33"/>
+                <path d="M32.7102 32.7097C33.0966 32.3226 33.0966 31.695 32.7102 31.3079L18.7181 17.2903C18.3317 16.9032 17.7052 16.9032 17.3188 17.2903C16.9325 17.6774 16.9325 18.305 17.3188 18.6921L31.311 32.7097C31.6974 33.0968 32.3238 33.0968 32.7102 32.7097Z" fill="#272A33"/>
+            </svg>
+                
+                
+        </div>
+        <nav class="burger-menu">
+            <ul class="burger__nav-list">
+                <li class="burger__nav-container"><a class="burger__nav-link" href="#">Главная</a></li>
+                <li class="burger__nav-container"><a class="burger__nav-link" href="#">Каталог</a></li>
+                <li class="burger__nav-container"><a class="burger__nav-link" href="#">О компании</a></li>
+                <li class="burger__nav-container"><a class="burger__nav-link" href="#">Оплата и доставка</a></li>
+                <li class="burger__nav-container"><a class="burger__nav-link" href="#">Контакты</a></li>
+            </ul>
+        </nav>
+            
+    </header>
+    <main class="main">
+        <section>
+            <h1>Рекомендуемое оборудование</h1>
+            <div class="product-card-list">
+                <div class="product-card">
+                    <img class="product-card__image" src="./public/тросс 1 5.png" alt="Product Image">
+                    <div class="product-card__info">
+                        <h2>Стальной канат для лифта GRS 9X21F(9Х17)-IWRC 1570</h2>
+                        <div class="">
+                            <div class="product-card__availability-info">
+                                <svg class="check-icon check-icon_green" width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M4 6.33333L6.21053 9L10 5" stroke="white" stroke-linecap="round"/>
+                                </svg>
+                                <p>В наличии 50 м.</p>
+                            </div>
+                            <button class="button product-card__button">Подробнее</button>  
+                        </div>
+                        
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img class="product-card__image" src="./public/ремень12 5.png" alt="Product Image">
+                    <div class="product-card__info">
+                        <h2>Плоский тяговый ремень для лифта GRS AAA717X1 (12 кордов)</h2>
+                        <div class="">
+                            <div class="product-card__availability-info">
+                                <svg class="check-icon check-icon_red" width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M4 6.33333L6.21053 9L10 5" stroke="white" stroke-linecap="round"/>
+                                </svg>
+                                <p>Под заказ</p>
+                            </div>
+                            <button class="button product-card__button">Подробнее</button> 
+                        </div>
+                        
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img class="product-card__image" src="./public/тросс 6 6.png" alt="Product Image">
+                    <div class="product-card__info">
+                        <h2>Стальной канат для лифта GRS 8X19S-NFC 1570</h2>
+                        <div class="">
+                            <div class="product-card__availability-info">
+                                <svg class="check-icon check-icon_green" width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M4 6.33333L6.21053 9L10 5" stroke="white" stroke-linecap="round"/>
+                                </svg>
+                                <p>В наличии 50 м.</p>
+                            </div>
+                            <button class="button product-card__button">Подробнее</button>  
+                        </div>
+                        
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img class="product-card__image" src="./public/тросс 1 5.png" alt="Product Image">
+                    <div class="product-card__info">
+                        <h2>Стальной канат для лифта GRS 9X21F(9Х17)-IWRC 1570</h2>
+                        <div class="">
+                            <div class="product-card__availability-info">
+                                <svg class="check-icon check-icon_green" width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M4 6.33333L6.21053 9L10 5" stroke="white" stroke-linecap="round"/>
+                                </svg>
+                                <p>В наличии 50 м.</p>
+                            </div>
+                            <button class="button product-card__button">Подробнее</button> 
+                        </div>
+                        
+                    </div>
+                </div>
+                <div class="product-card product-card_optional">
+                    <img class="product-card__image" src="./public/тросс 4 8.png" alt="Product Image">
+                    <div class="product-card__info">
+                        <h2>Стальной канат для лифта GRS 8X19W-CWC 1570</h2>
+                        <div class="">
+                            <div class="product-card__availability-info">
+                                <svg class="check-icon check-icon_green" width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M4 6.33333L6.21053 9L10 5" stroke="white" stroke-linecap="round"/>
+                                </svg>
+                                <p>В наличии 50 м.</p>
+                            </div>
+                            <button class="button product-card__button">Подробнее</button>
+                        </div>
+                        
+                    </div>
+                </div>
+                <div class="product-card product-card_optional">
+                    <img class="product-card__image" src="./public/ремень8 6.png" alt="Product Image">
+                    <div class="product-card__info">
+                        <h2>Купить плоский тяговый ремень для лифта GRS AAA717AJ1(8 кордов) </h2>
+                        <div class="">
+                            <div class="product-card__availability-info">
+                                <svg class="check-icon check-icon_green" width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M4 6.33333L6.21053 9L10 5" stroke="white" stroke-linecap="round"/>
+                                </svg>
+                                <p>В наличии 50 м.</p>
+                            </div>
+                            <button class="button product-card__button">Подробнее</button> 
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="">
+                <button class="button product-card__button product-card__button_bottom">Перейти в каталог</button>
+            </div>
+        </section>
+        
+        <section class="about-section">
+            <h1>О компании</h1>
+            <div class="about-company">
+                <div class="about-company__images">
+                    <div class="about-company__image">
+                        <img src="./public/about_hero.png" alt="About Company Image">
+                    </div>
+                    <div class="about-company__image">
+                        <img src="./public/about_1.png" alt="About Company Image">
+                        <img src="./public/about_2.png" alt="About Company Image">
+                    </div>
+                </div>
+                <div class="about-company__info">
+                    <div class="about-company__text-wrapper">
+                        <p class="about-company__main-text">
+                            Компания «SPARTSPRO» специализируется на поставках лифтового оборудования, комплектующих и запчастей для лифтов и эскалаторов ведущих мировых и российских производителей.
+                        </p>
+                        <div class="about-company__icon-block">
+                            <svg class="check-icon check-icon_red check-icon_large" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6 11.7647L10.1538 16L18 8" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                            <p>Гарантия качества – работаем только с проверенными производителями.</p>
+                        </div>
+                        <div class="about-company__icon-block">
+                            <svg class="check-icon check-icon_red check-icon_large" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6 11.7647L10.1538 16L18 8" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                            <p>Собственный склад – более 30 000 наименований в наличии для оперативных отгрузок.</p>
+                        </div>
+                        <div class="about-company__icon-block">
+                            <svg class="check-icon check-icon_red check-icon_large" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6 11.7647L10.1538 16L18 8" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                            <p>Соблюдение сроков – приоритет компании: быстрая обработка заказов и доставка без задержек.</p>
+                        </div>
+                        <p class="about-company__secondary-text">
+                            Мы обеспечиваем бесперебойные поставки для ваших проектов. Оставьте заявку – и получите коммерческое предложение в кратчайшие сроки!
+                        </p>
+                        <div class="">
+                            <button class="button about-company__button">Подробнее</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
