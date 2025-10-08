@@ -329,7 +329,7 @@ h2 {
     .product-card {
         flex-direction: column;
         max-width: 45%;
-        width: 170px;
+        /* width: 170px; */
         gap: 0;
         align-self: stretch;
         justify-content: flex-start;
@@ -349,9 +349,14 @@ h2 {
 
     }
 
+    .product-card__availability-info p {
+        margin: 10px 0;
+        font-size: 14px;
+    }
+
     .product-card__image {
-        max-width: 100%;
-        height: 170px;
+        width: 100%;
+        height: auto;
     }
 }
 
@@ -359,4 +364,5 @@ h2 {
     .wrapper {
         padding: 0px 15px 50px 15px;
     }
+    
 }
